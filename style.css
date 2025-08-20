@@ -1,0 +1,75 @@
+
+body{
+    background-color: #080808;
+    color: #fff;
+    min-height: 100vh;
+    position: relative;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 50vw;
+    height: 100vh;
+    background-image: url(https://tse3.mm.bing.net/th/id/OIP.IPm3rUESiYLPnQCxBZY6vAAAAA?rs=1&pid=ImgDetMain&o=7&rm=3);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: 0;
+}
+}
+#header, .container, nav, nav * {
+    position: relative;
+    z-index: 1;
+}
+#header{
+    width: 100vw;
+    height: 80px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: rgba(8, 8, 8, 0.95);
+    box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+    z-index: 1000;
+}
+.container{
+    padding: 10px 10%;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+    padding: 0 40px;
+
+}
+/* Simple logo text styling */
+.logo-text {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #fff;
+    margin-right: 30px;
+    letter-spacing: 2px;
+}
+}
+nav ul li{
+    display: inline-block;
+    margin: 0 18px;
+    list-style: none;
+    position: relative;
+}
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.1rem;
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: background 0.2s, color 0.2s;
+}
+
+nav ul li a:hover, nav ul li a:focus {
+    background: #00ffe7;
+    color: #080808;
+}
